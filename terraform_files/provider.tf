@@ -9,7 +9,7 @@ terraform {
   }
   # terraform 상태관리를 위한 remote 백엔드 설정. s3와 DynamoDB 생성 O(5/12)
   backend "s3" {
-    bucket         = "fastforward-tfstate"
+    bucket         = "fastforward-tfstate1"
     key            = "prod/terraform.tfstate"
     region         = "ap-northeast-2"
     use_lockfile   = true 
